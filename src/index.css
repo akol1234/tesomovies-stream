@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 216 19% 5%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 357 92% 47%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 357 92% 55%;
+
+    --secondary: 47 91% 53%;
+    --secondary-foreground: 0 0% 0%;
+
+    --accent: 348 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 15%;
+    --ring: 357 92% 47%;
+
+    --radius: 0.75rem;
+
+    /* Enhanced Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(357 92% 47%), hsl(348 100% 50%));
+    --gradient-secondary: linear-gradient(135deg, hsl(47 91% 53%), hsl(357 92% 47%));
+    --gradient-hero: linear-gradient(180deg, hsl(216 19% 5%), hsl(0 0% 8%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 12% / 0.6), hsl(0 0% 15% / 0.4));
+
+    /* Sophisticated Shadows */
+    --shadow-primary: 0 10px 40px -10px hsl(357 92% 47% / 0.4);
+    --shadow-glow: 0 0 80px hsl(357 92% 47% / 0.3);
+    --shadow-card: 0 8px 32px -8px hsl(0 0% 0% / 0.5);
+
+    /* Smooth Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
